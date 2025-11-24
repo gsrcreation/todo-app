@@ -1,0 +1,23 @@
+[
+  {
+    "task": "Assignment 1",
+    "done": true,
+    "priority": "High",
+    "due_date": "2025-11-24",
+    "category": "study"
+  },
+  {
+    "task": "Project 5",
+    "done": true,
+    "priority": "Medium",
+    "due_date": "2025-11-24",
+    "category": "Work"
+  },
+  {
+    "task": "Coaching Work",
+    "done": false,
+    "priority": "Low",
+    "due_date": "2025-11-19",
+    "category": "Study"
+  }
+]
