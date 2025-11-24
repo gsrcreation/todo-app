@@ -98,6 +98,6 @@ This project also helped me practice file handling using JSON.
 
 ## **🔗 GitHub Repo Link**
 
-*(Add your GitHub link here after uploading)*
+https://github.com/gsrcreation/todo-app 
 
 ---
